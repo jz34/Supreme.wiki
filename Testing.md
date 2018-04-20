@@ -1,1 +1,30 @@
-Welcome to the Supreme wiki!
+# Accounts
+* admin/admin  -Admin role
+* bob/bob      -Seller role
+* dan/dan      -Buyer role
+* (anonymous)  -Anonymous role
+
+
+# Testing Steps
+## **i. A user related to another user**
+When buyer dan buys an item listed by seller bob, this item will appear both in ban's order history and bob's sale history.
+1. Login with seller account bob/bob.
+2. In profile page, click "sell" button. List an item named as "Box Logo Tee" following the instructions.
+3. Logout bob/bob and login in with buyer account dan/dan.
+4. Go to home page and type "Box" in search box and click search button. The Box Logo Tee will appear in the search result.
+5. Go to the detailed product page by clicking the Box Logo Tee image.
+6. Click "add to cart" and then go to the shopping cart by clicking the cart sign in the left side of the footer.
+7. Click "Checkout" button and fill in all the information needed in the checkout page and then click "Check Out".
+8. Go to buyer profile by clicking the user sign in the right sign of the footer.
+9. Click "Order History" button and you will see the Box Logo Tee is listed in the order history.
+10. Switch the account with seller bob/bob.
+11. In seller profile page, Click "Sale History" button and you will see the Box Logo Tee is listed in the sale history.
+
+## **ii. A user searches for list of domain objects that match a criteria**
+After seller bob post an item called "Box Logo Tee", buyer dan can search for this item by searching with the key words.
+1. Login with seller account bob/bob.
+2. In profile page, click "sell" button. List an item named as "Box Logo Tee" following the instructions.
+3. Logout bob/bob and login in with buyer account dan/dan.
+4. Go to home page and type "Box" in search box and click search button. The Box Logo Tee will appear in the search result.
+
+## **ii. A user searches for list of domain objects that match a criteria**
