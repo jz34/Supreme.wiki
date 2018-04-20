@@ -84,16 +84,20 @@ An order that contains several products
 
 
 ## **viii. An admin creates a user**
-
+1. Login in with Admin account admin/admin.
+2. Click "Edit Users" button in admin profile page.
+3. Go to user create page by clicking "New User" button.
+3. Fill in the username and password for this new user and confirm the entry by clicking "Submit" button.
+4. Admin will be directed to edit/update user page and the admin can add more information for this user here.
 
 ## **ix. An admin lists all users**
 1. Login in with Admin account admin/admin.
-2. Click "Edit Users" in admin profile page.
+2. Click "Edit Users" button in admin profile page.
 3. Click "Show All" button and all users will show in page.
 
 ## **x. An admin edits/updates a particular user**
 1. Login in with Admin account admin/admin.
-2. Click "Edit Users" in admin profile page.
+2. Click "Edit Users" button in admin profile page.
 3. Type the particular user name in User Search box and click the "Search" button.
 4. This particular user will show on page.
 5. Go to user edit page by clicking "Update" button under the user information.
@@ -101,6 +105,6 @@ An order that contains several products
 
 ## **xi. An admin removes a user**
 1. Login in with Admin account admin/admin.
-2. Click "Edit Users" in admin profile page.
+2. Click "Edit Users" button in admin profile page.
 3. Click "Show All" button and all users will show in page or Type the particular user name in User Search box and click the "Search" button.
 4. Click "Delete" button under the user information and the user will be deleted.
