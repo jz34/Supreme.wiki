@@ -25,11 +25,25 @@ After seller bob post an item called "Box Logo Tee", buyer dan can search for th
 1. Login with seller account bob/bob.
 2. In profile page, click "sell" button. List an item named as "Box Logo Tee" following the instructions.
 3. Logout bob/bob and login in with buyer account dan/dan.
-4. Go to home page and type "Box" in search box and click search button. The Box Logo Tee will appear in the search result.
+4. Go to home page and type "Box" (or any key words related to "Box Logo Tee") in search box and click search button. The Box Logo Tee will appear in the search result.
 
-## **ii. A user views details of a particular domain object listed in the search results**
+## **iii. A user views details of a particular domain object listed in the search results**
 1. Login with seller account bob/bob.
 2. In profile page, click "sell" button. List an item named as "Box Logo Tee" following the instructions.
 3. Logout bob/bob and login in with buyer account dan/dan.
 4. Go to home page and type "Box" in search box and click search button. The Box Logo Tee will appear in the search result.
 5. Go to the detailed product page by clicking the Box Logo Tee image.
+
+## **iv. A user views all domain objects related to the user**
+Buyer dan sees all orders listed in his order history
+1. Login with seller account bob/bob.
+2. In profile page, click "sell" button. List first item named as "Box Logo Tee" and second item names as "Supreme Logo Hat".
+3. Logout bob/bob and login in with buyer account dan/dan.
+4. Go to home page and type "Box" in search box and click search button. The Box Logo Tee will appear in the search result.
+5. Go to the detailed product page by clicking the Box Logo Tee image and add it to the cart.
+6. Go to home page and type "Hat" in search box and click search button. The Supreme Logo Hat will appear in the search result.
+7. Go to the detailed product page by clicking the Supreme Logo Hat image and add it to the cart.
+8. Go to the shopping cart by clicking the cart sign in the left side of the footer.
+9. Click "Checkout" button and fill in all the information needed in the checkout page and then click "Check Out".
+10. Go to buyer profile by clicking the user sign in the right sign of the footer.
+11. Click "Order History" button and you will see all bought items are listed in the order history.
