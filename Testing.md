@@ -96,8 +96,7 @@ An order that contains several products
 1. Login in with Admin account admin/admin.
 2. Click "Edit Users" button in admin profile page.
 3. Go to user create page by clicking "New User" button.
-3. Fill in the username and password for this new user and confirm the entry by clicking "Submit" button.
-4. Admin will be directed to edit/update user page and the admin can add more information for this user here.
+4. Fill in the username and password for this new user and confirm the entry by clicking "Submit" button.
 
 ## **ix. An admin lists all users**
 1. Login in with Admin account admin/admin.
