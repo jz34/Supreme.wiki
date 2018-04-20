@@ -1,8 +1,9 @@
 # Accounts
-* admin/admin  -Admin role
-* bob/bob      -Seller role
-* dan/dan      -Buyer role
-* (anonymous)  -Anonymous role
+* admin/admin  -Admin role 
+* bob/bob      -Seller role 
+* dan/dan      -Buyer role 
+* alice/alice  -Buyer role 
+* (anonymous)  -Anonymous role 
 
 
 # Testing Steps
@@ -54,10 +55,18 @@ Buyer dan sees all orders listed in his order history
 
 
 ## **v. A user views all other users related to the user**
-1.
-2.
-3.
-4.
+Seller bob can view all the users bought his items in sale history.
+1. Login with seller account bob/bob.
+2. In profile page, click "sell" button. List first item named as "Box Logo Tee" and second item names as "Supreme Logo Hat".
+3. Logout bob/bob and login in with buyer account dan/dan.
+4. Go to home page and type "Box" in search box and click search button. The Box Logo Tee will appear in the search result.
+5. Go to the detailed product page by clicking the Box Logo Tee image and add it to the cart.
+8. Go to the shopping cart by clicking the cart sign in the left side of the footer.
+9. Click "Checkout" button and fill in all the information needed in the checkout page and then click "Check Out".
+10. Switch the account with buyer alice/alice
+11. repeat the step from 4 to 9, but searching with "Hat" to buy the Supreme Logo Hat.
+12. Switch the account with seller bob/bob and go to sale history by clicking "Sale History" in profile page.
+13. All the buyers are shown in bob's sale history.
 
 
 ## **vi. A user related to a domain object**
