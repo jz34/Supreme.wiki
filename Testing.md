@@ -27,4 +27,9 @@ After seller bob post an item called "Box Logo Tee", buyer dan can search for th
 3. Logout bob/bob and login in with buyer account dan/dan.
 4. Go to home page and type "Box" in search box and click search button. The Box Logo Tee will appear in the search result.
 
-## **ii. A user searches for list of domain objects that match a criteria**
+## **ii. A user views details of a particular domain object listed in the search results**
+1. Login with seller account bob/bob.
+2. In profile page, click "sell" button. List an item named as "Box Logo Tee" following the instructions.
+3. Logout bob/bob and login in with buyer account dan/dan.
+4. Go to home page and type "Box" in search box and click search button. The Box Logo Tee will appear in the search result.
+5. Go to the detailed product page by clicking the Box Logo Tee image.
